@@ -2,7 +2,7 @@
 
 # Jimin Lukas Lee
 
-### AI · Web · Network
+### AI · SW
 
 <br/>
 
